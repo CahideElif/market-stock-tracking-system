@@ -1,0 +1,7 @@
+C:\Users\halim\Desktop\Programlama Algoritmalar\Vize Proje #5\Vize Proje #5\bin\Debug\Vize Proje #5.exe.config
+C:\Users\halim\Desktop\Programlama Algoritmalar\Vize Proje #5\Vize Proje #5\bin\Debug\Vize Proje #5.exe
+C:\Users\halim\Desktop\Programlama Algoritmalar\Vize Proje #5\Vize Proje #5\bin\Debug\Vize Proje #5.pdb
+C:\Users\halim\Desktop\Programlama Algoritmalar\Vize Proje #5\Vize Proje #5\obj\Debug\Vize Proje #5.csproj.AssemblyReference.cache
+C:\Users\halim\Desktop\Programlama Algoritmalar\Vize Proje #5\Vize Proje #5\obj\Debug\Vize Proje #5.csproj.CoreCompileInputs.cache
+C:\Users\halim\Desktop\Programlama Algoritmalar\Vize Proje #5\Vize Proje #5\obj\Debug\Vize Proje #5.exe
+C:\Users\halim\Desktop\Programlama Algoritmalar\Vize Proje #5\Vize Proje #5\obj\Debug\Vize Proje #5.pdb
